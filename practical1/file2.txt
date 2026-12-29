@@ -1,0 +1,10 @@
+• Hardware and user bridge. It provides an interface—such as a graphical desktop or command-line shell—so users and applications can interact with hardware without writing low-level machine code.
+• Kernel as the core. The kernel is the central part of the OS that runs in a privileged mode to directly control the CPU, memory, and peripheral devices.
+• Process management and scheduling. It creates, schedules, and terminates running programs, allocating CPU time so multiple tasks run smoothly.
+• Multitasking and concurrency. Modern operating systems allow multiple applications to execute at the same time while keeping their workspaces isolated.
+• Memory management. It tracks primary memory (RAM), allocates space to active programs, maps virtual addresses to physical memory, and frees space when tasks finish.
+• File system organization. It organizes data into files and directories on storage drives, managing how data is read, written, and accessed.
+• Device and I/O control. Using device drivers, it coordinates communication with keyboards, displays, printers, and storage disks.
+• Security and access control. It protects data and system stability through user authentication, file permissions, encryption, and process isolation.
+• Networking and error handling. It manages network connections for internet access and monitors system operations to detect and recover from hardware or software errors.
+• Common types and examples. Operating systems include desktop, mobile, server, and real-time systems, with popular examples such as Windows, macOS, Linux, Android, and iOS
